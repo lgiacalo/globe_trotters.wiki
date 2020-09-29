@@ -7,6 +7,7 @@
 - http://wildspaceschool.wilders.tk/
 - http://wildreview.wilders.tk/
 - https://antropom.github.io/wild-games/
+- https://www.lovetrotters.net/voyage-au-vanuatu/
 
 ## Links
 - https://www.lovetrotters.net/voyage-au-vanuatu/
