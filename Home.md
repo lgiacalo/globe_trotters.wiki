@@ -18,5 +18,7 @@
 - Font : https://fonts.google.com/
 - Free Pic : https://pixabay.com/fr/ - https://unsplash.com/
 - Palettes : https://coolors.co/07689f-ffc93c-e9f1f7-d9d7dd 
+- Police texte descriptif etc, https://fonts.google.com/specimen/Roboto?preview.text_type=custom
+- Police titre, button, link https://fonts.google.com/specimen/Sansita+Swashed
 
 
